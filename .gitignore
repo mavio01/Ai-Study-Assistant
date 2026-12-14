@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Environment variables and API keys
+.env
+.env.*
+!.env.example
+
+# Production builds
+dist/
+build/
+
+# Logs
+*.log
+
+# Editor settings
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
