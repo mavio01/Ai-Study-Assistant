@@ -109,21 +109,23 @@ Open the application at:
 
 ## Live Website
 
-Deployment link coming soon.
+https://ai-study-assistant-grs8.onrender.com
 
 ## Project Team
 
-| Developer | Role |
+| Developer | Student Number | Role |
 |-----------|------|
-| Oluwatosin V Ogunmola | Project Developer |
-| [Second Developer Name] | Project Developer |
+| Oluwatosin V Ogunmola | 20160601 | Project Developer |
+| Bilyaminu Kuta Adamu| 21911001 | Project Developer |
 
 ## Project Status
 
-Core development completed.
-Local functionality testing completed.
-Production build successful.
-Deployment pending.
+- Core development completed.
+- Local functionality testing completed.
+- Production build successful.
+- Frontend and backend successfully deployed.
+- All eight core features passed live testing.
+- Version 1.0 successfully released.
 
 ## Acknowledgements
 
